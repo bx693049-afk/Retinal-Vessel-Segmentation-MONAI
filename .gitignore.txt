@@ -1,0 +1,13 @@
+# 数据集和权重文件
+dataset/
+checkpoints/
+*.pth
+
+# 缓存和临时文件
+__pycache__/
+*.pyc
+.DS_Store
+
+# 虚拟环境 (如果你建在项目里的话)
+venv/
+env/
